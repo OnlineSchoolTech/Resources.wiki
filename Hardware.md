@@ -1,12 +1,12 @@
 ## Headsets:
 
-### [Logitech H390](https://amzn.to/2Q935wI)
+### [Logitech H390][2]
 
-![Logitech H390.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/8zdKoG4/3987839088-Logitech%20H390.jpg?Signature=f5AJPzInN2WWM2qAfBwYcdenpGs%3D&Expires=1541117388&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ)
+[![Logitech H390.jpg][1]][2]
 
-### [Mpow 071](https://amzn.to/2PCEIu6)
+### [Mpow 071][4]
 
-![Mpow 071.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/8zdKoG4/2679768803-Mpow%20071.jpg?Signature=DuI1ezCDvaBFXA%2Fp6o%2BdTX3GhdY%3D&Expires=1541117388&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ)
+[![Mpow 071.jpg][3]][4]
 ___
 
 ## Webcams:
@@ -22,3 +22,9 @@ ___
 ### [Logitech C525](https://amzn.to/2P5otWU)
 
 ![Logitech C525.jpg](https://bitbucket-assetroot.s3.amazonaws.com/repository/8zdKoG4/2896646225-Logitech%20C525.jpg?Signature=56XqSfREhJHnBNbXKljTiAUPCq0%3D&Expires=1541117388&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ)
+
+
+  [1]: https://bitbucket-assetroot.s3.amazonaws.com/repository/8zdKoG4/3987839088-Logitech%20H390.jpg?Signature=f5AJPzInN2WWM2qAfBwYcdenpGs%3D&Expires=1541117388&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ
+  [2]: https://amzn.to/2Q935wI
+  [3]: https://bitbucket-assetroot.s3.amazonaws.com/repository/8zdKoG4/2679768803-Mpow%20071.jpg?Signature=DuI1ezCDvaBFXA%2Fp6o%2BdTX3GhdY%3D&Expires=1541117388&AWSAccessKeyId=AKIAIQWXW6WLXMB5QZAQ
+  [4]: https://amzn.to/2PCEIu6
