@@ -27,10 +27,10 @@ ___
   [1]: https://i.imgur.com/fDyWAFk.jpg
   [2]: https://amzn.to/2Q935wI
   [3]: https://i.imgur.com/4IPMnNQ.jpg
-  [4]: https://amzn.to/2PCEIu6
+  [4]: https://amzn.to/2NIbicC
   [5]: https://i.imgur.com/pL2dL4x.jpg
-  [6]: https://amzn.to/2yKjAZq
+  [6]: https://amzn.to/2NLrcmP
   [7]: https://i.imgur.com/YXzhqMT.jpg
-  [8]: https://amzn.to/2JxMqAn
+  [8]: https://amzn.to/2MQTFrs
   [9]: https://i.imgur.com/lx6MAgi.jpg
-  [10]: https://amzn.to/2P5otWU
+  [10]: https://amzn.to/2MPafbn
