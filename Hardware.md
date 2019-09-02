@@ -24,7 +24,7 @@ ___
 [![Logitech C525.jpg][9]][10]
 
 
-  [1]: https://i.imgur.com/fDyWAFk.jpg
+  [1]: https://i.imgur.com/J5mWXgO.jpg
   [2]: https://amzn.to/2Q935wI
   [3]: https://i.imgur.com/4IPMnNQ.jpg
   [4]: https://amzn.to/2NIbicC
